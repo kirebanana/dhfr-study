@@ -1,0 +1,9 @@
+# Python 3.11; the verified run used the PyTorch CPU wheel.
+torch==2.15.0
+transformers==4.57.6
+numpy==2.4.6
+pandas==3.1.2
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+sequence-models==1.8.0
